@@ -1,0 +1,8 @@
+import java.io.FileWriter;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.io.file;
+import java.util.zip.DeflaterOutputStream;
+public class CompressingDemo{
+    
+}

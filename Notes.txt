@@ -56,7 +56,7 @@ Methods in Thread Synchronization :
 2. notify();
 3. notifyAll();
 
-Problem : Write a java programt to demonstarte interThread communication and 
+Problem : Write a java program to demonstarte interThread communication and 
 
 
 ***MODULE 5***
@@ -69,3 +69,19 @@ program : IOdemo.java
 Problem : Write a java program to read the contents of a files and display on screen
 Program : IOread.java
 
+Date : 20/11/2026
+
+Problem : Write a program to demonstarte File write and File read
+program : FileWriter.java
+
+Problem : Write a java program to display the contents of classs
+program : FileReader.java
+
+Problem : Write Java program to compress a file by using DeflaterOutputStrean
+program : CompressingDemo.java
+
+Problem : Write a java program to decompress a file (Sample.def) using InflaterInputString
+Program : 
+
+Problem : Write a java program to generate archive (ZIP) using ZipOutputStream class
+Program : 
